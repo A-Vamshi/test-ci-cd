@@ -8,7 +8,7 @@ from pathlib import Path
 
 from deepeval.dataset import EvaluationDataset, Golden
 
-DATASET_ALIAS = "nimbus-support-goldens"
+DATASET_ALIAS = "my-dataset"
 
 
 def main() -> None:
